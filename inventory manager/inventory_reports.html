@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reports - Inventory Manager</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>Inventory Reports & Valuation</h1>
+    <nav>
+        <a href="manager_dashboard.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2>Generate Custom Report</h2>
+    <form action="#" method="post">
+        <label for="report_type">Select Report Type:</label><br>
+        <select id="report_type" name="report_type" required>
+            <option value="valuation">Stock Valuation Report</option>
+            <option value="low_stock">Low Stock Alert Report</option>
+            <option value="movement">Stock In/Out History Report</option>
+        </select><br><br>
+
+        <label for="start_date">From Date:</label>
+        <input type="date" id="start_date" name="start_date">
+
+        <label for="end_date">To Date:</label>
+        <input type="date" id="end_date" name="end_date"><br><br>
+
+        <button type="submit">Generate Report (View on Screen)</button>
+        <button type="submit" name="export" value="pdf">Download as PDF/CSV</button>
+    </form>
+    <hr>
+
+    <h2>Report Preview: Stock Valuation</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>SKU</th>
+                <th>Product Name</th>
+                <th>Quantity</th>
+                <th>Unit Cost</th>
+                <th>Total Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>ELEC-101</td>
+                <td>Zingletron Board</td>
+                <td>45</td>
+                <td>22.50</td>
+                <td>1,012.50</td>
+            </tr>
+            <tr>
+                <td>ELEC-102</td>
+                <td>WobbleZap Sensor</td>
+                <td>4</td>
+                <td>4.00</td>
+                <td>16.00</td>
+            </tr>
+            <tr>
+                <td colspan="4" style="text-align: right;"><strong>Grand Total:</strong></td>
+                <td><strong>1,028.50</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>

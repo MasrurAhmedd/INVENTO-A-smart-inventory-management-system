@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Purchase Orders - Inventory Manager</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>Purchase Order Management</h1>
+    <nav>
+        <a href="manager_dashboard.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2 id="create-po">Create Purchase Order (PO)</h2>
+    <form id="purchase-order-form" action="#" method="post">
+        <label for="po_number">PO Number:</label><br>
+        <input type="text" id="po_number" name="po_number" value="PO-2026-050" readonly><br><br>
+
+        <label for="supplier">Select Supplier:</label><br>
+        <select id="supplier" name="supplier" required>
+            <option value="">-- Choose Supplier --</option>
+            <option value="Goblin Gear Co.">Goblin Gear Co.</option>
+            <option value="Moonbox Movers">Moonbox Movers</option>
+        </select><br><br>
+
+        <label for="item_sku">Product SKU & Quantity:</label><br>
+        <input type="text" name="item_sku" placeholder="SKU (e.g. ELEC-102)" required>
+        <input type="number" name="order_qty" placeholder="Quantity" min="1" step="1" style="width: 80px;" required><br><br>
+
+        <label for="expected_date">Expected Delivery Date:</label><br>
+        <input type="date" id="expected_date" name="expected_date" required><br><br>
+
+        <button type="submit">Submit Purchase Order</button>
+    </form>
+    <hr>
+
+    <h2>Active Purchase Orders</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>PO ID</th>
+                <th>Supplier</th>
+                <th>Items Ordered</th>
+                <th>Status</th>
+                <th>Expected Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="purchase-order-list">
+            <tr>
+                <td>PO-2026-048</td>
+                <td>Goblin Gear Co.</td>
+                <td>WobbleZap Sensor (Qty: 50)</td>
+                <td>Pending Approval</td>
+                <td>2026-11-10</td>
+                <td><a href="#">Cancel</a> | <a href="#">Approve</a></td>
+            </tr>
+            <tr>
+                <td>PO-2026-049</td>
+                <td>Moonbox Movers</td>
+                <td>Zingletron Board (Qty: 100)</td>
+                <td>Shipped</td>
+                <td>2026-11-05</td>
+                <td><a href="#">View Details</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>

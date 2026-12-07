@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>System Audit Logs - System Admin</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>System Audit Logs</h1>
+    <nav>
+        <a href="admin.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2>Filter Logs</h2>
+    <form action="#" method="get">
+        <label for="log_user">User:</label>
+        <select id="log_user" name="log_user">
+            <option value="">All Users</option>
+            <option value="admin_zorp">admin_zorp</option>
+            <option value="manager_wobble">manager_wobble</option>
+        </select>
+
+        <label for="log_action">Action Type:</label>
+        <select id="log_action" name="log_action">
+            <option value="">All Actions</option>
+            <option value="LOGIN">LOGIN</option>
+            <option value="UPDATE">UPDATE</option>
+            <option value="DELETE">DELETE</option>
+        </select>
+
+        <label for="log_date">Date:</label>
+        <input type="date" id="log_date" name="log_date">
+
+        <button type="submit">Filter</button>
+    </form>
+    <br>
+
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Log ID</th>
+                <th>Timestamp</th>
+                <th>User</th>
+                <th>Action</th>
+                <th>Details</th>
+                <th>IP Address</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>LOG-9001</td>
+                <td>2026-10-26 09:15:22</td>
+                <td>admin_zorp</td>
+                <td>LOGIN</td>
+                <td>Successful login </td>
+                <td>192.168.1.10</td>
+            </tr>
+            <tr>
+                <td>LOG-9002</td>
+                <td>20-10-26 09:30:10</td>
+                <td>mdad_manager</td>
+                <td>UPDATE</td>
+                <td>Updated stock for pruducts</td>
+                <td>192.168.1.15</td>
+            </tr>
+            <tr>
+                <td>LOG-9003</td>
+                <td>202-10-26 10:02:45</td>
+                <td>admin_zorp</td>
+                <td>DELETE</td>
+                <td>Deactivated user account USR9</td>
+                <td>192.168.1.10</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>

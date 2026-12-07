@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Users - System Admin</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>User Management</h1>
+    <nav>
+        <a href="admin.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2 id="add-user">Add New User</h2>
+    <form id="user-form" action="#" method="post">
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="password">Temporary Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+
+        <label for="role">Assign Role:</label><br>
+        <select id="role" name="role" required>
+            <option value="">-- Select Role --</option>
+            <option value="admin">System Admin</option>
+            <option value="manager">Inventory Manager</option>
+            <option value="staff">Warehouse / Sales Staff</option>
+            <option value="supplier">Supplier / Vendor</option>
+        </select><br><br>
+
+        <label for="status">Account Status:</label><br>
+        <select id="status" name="status">
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+        </select><br><br>
+
+        <button type="submit">Create Account</button>
+        <button type="reset">Clear Form</button>
+    </form>
+    <hr>
+
+    <h2>Existing Users List</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>User ID</th>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Role</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="user-list">
+            <tr>
+                <td>USR-001</td>
+                <td>admin_zorp</td>
+                <td>admin@zorp.example</td>
+                <td>System Admin</td>
+                <td>Active</td>
+                <td>
+                    <a href="#">Edit</a> | 
+                    <a href="#">Deactivate</a>
+                </td>
+            </tr>
+            <tr>
+                <td>USR-2</td>
+                <td>manager_wobble</td>
+                <td>manager@wobble.example</td>
+                <td>Inventory Manager</td>
+                <td>Active</td>
+                <td>
+                    <a href="#">Edit</a> | 
+                    <a href="#">Deactivate</a>
+                </td>
+            </tr>
+            <tr>
+                <td>USR-003</td>
+                <td>staff_gizmo</td>
+                <td>staff@gizmo.example</td>
+                <td>Warehouse Staff</td>
+                <td>Inactive</td>
+                <td>
+                    <a href="#">Edit</a> | 
+                    <a href="#">Activate</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manage Products - Inventory Manager</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>Product Management</h1>
+    <nav>
+        <a href="manager_dashboard.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2 id="add-product">Add New Product</h2>
+    <form id="product-form" action="#" method="post">
+        <label for="sku">SKU / Product Code:</label><br>
+        <input type="text" id="sku" name="sku" placeholder="e.g. ELEC-001" required><br><br>
+
+        <label for="prod_name">Product Name:</label><br>
+        <input type="text" id="prod_name" name="prod_name" required><br><br>
+
+        <label for="category">Category:</label><br>
+        <select id="category" name="category" required>
+            <option value="">-- Select Category --</option>
+            <option value="Zappy Gizmos">Zappy Gizmos</option>
+            <option value="Mystery Materials">Mystery Materials</option>
+            <option value="Moon Boxes">Moon Boxes</option>
+        </select><br><br>
+
+        <label for="unit_price">Unit Price:</label><br>
+        <input type="number" id="unit_price" name="unit_price" min="0" step="0.01" required><br><br>
+
+        <label for="stock_qty">Initial Stock Quantity:</label><br>
+        <input type="number" id="stock_qty" name="stock_qty" min="0" step="1" required><br><br>
+
+        <label for="reorder_level">Reorder Threshold Level:</label><br>
+        <input type="number" id="reorder_level" name="reorder_level" min="0" step="1" required><br><br>
+
+        <button type="submit">Save Product</button>
+        <button type="reset">Clear</button>
+    </form>
+    <hr>
+
+    <h2>Search Product Catalog</h2>
+    <form action="#" method="get">
+        <input type="text" name="search" placeholder="Search by name or SKU..." required>
+        <button type="submit">Search</button>
+    </form>
+    <br>
+
+    <h2>Current Inventory Stock</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>SKU</th>
+                <th>Product Name</th>
+                <th>Category</th>
+                <th>Price</th>
+                <th>In Stock</th>
+                <th>Reorder Level</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="product-list">
+            <tr>
+                <td>ELEC-101</td>
+                <td>Zingletron Board</td>
+                <td>Zappy Gizmos</td>
+                <td>22.50</td>
+                <td>45</td>
+                <td>10</td>
+                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+            </tr>
+            <tr>
+                <td>ELEC-102</td>
+                <td>WobbleZap Sensor</td>
+                <td>Zappy Gizmos</td>
+                <td>4.00</td>
+                <td>4</td>
+                <td>10</td>
+                <td><a href="#">Edit</a> | <a href="#">Delete</a> <strong>(LOW)</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>

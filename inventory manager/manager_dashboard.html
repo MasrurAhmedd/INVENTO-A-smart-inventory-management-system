@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventory Manager Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>Inventory Manager Dashboard</h1>
+    <p>Welcome, <strong>Inventory Manager</strong></p>
+    <hr>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Main Home</a></li>
+            <li><a href="manager_dashboard.html">Dashboard Home</a></li>
+            <li><a href="manage_products.html">Product Management (Catalog)</a></li>
+            <li><a href="purchase_orders.html">Purchase Orders</a></li>
+            <li><a href="manage_suppliers.html">Supplier Management</a></li>
+            <li><a href="inventory_reports.html">Reports & Analytics</a></li>
+        </ul>
+    </nav>
+    <hr>
+
+    <h2>Stock Status Overview</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <tr>
+            <th>Indicator</th>
+            <th>Count</th>
+        </tr>
+        <tr>
+            <td>Total Unique Gizmos</td>
+            <td>158</td>
+        </tr>
+        <tr>
+            <td>Low Stock Items (Needs Reorder)</td>
+            <td>6</td>
+        </tr>
+        <tr>
+            <td>Pending Purchase Orders</td>
+            <td>3</td>
+        </tr>
+        <tr>
+            <td>Active Suppliers</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td>Total Inventory Value</td>
+            <td>45,200.00</td>
+        </tr>
+    </table>
+
+    <h2>Quick Shortcuts</h2>
+    <ul>
+        <li><a href="manage_products.html#add-product">Add New Product to Inventory</a></li>
+        <li><a href="purchase_orders.html#create-po">Create New Purchase Order</a></li>
+        <li><a href="inventory_reports.html">Generate Stock Valuation Report</a></li>
+    </ul>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Supplier Management - Inventory Manager</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>Supplier Directory</h1>
+    <nav>
+        <a href="manager_dashboard.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2>Add New Supplier</h2>
+    <form id="supplier-form" action="#" method="post">
+        <label for="sup_name">Company Name:</label><br>
+        <input type="text" id="sup_name" name="sup_name" required><br><br>
+
+        <label for="contact_person">Contact Person:</label><br>
+        <input type="text" id="contact_person" name="contact_person"><br><br>
+
+        <label for="sup_email">Email Address:</label><br>
+        <input type="email" id="sup_email" name="sup_email" required><br><br>
+
+        <label for="sup_phone">Phone Number:</label><br>
+        <input type="text" id="sup_phone" name="sup_phone"><br><br>
+
+        <label for="sup_address">Address:</label><br>
+        <textarea id="sup_address" name="sup_address" rows="2" cols="30"></textarea><br><br>
+
+        <button type="submit">Add Supplier</button>
+    </form>
+    <hr>
+
+    <h2>Registered Suppliers</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Company Name</th>
+                <th>Contact Person</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="supplier-list">
+            <tr>
+                <td>SUP-01</td>
+                <td>Goblin Gear Co.</td>
+                <td>Captain Noodle</td>
+                <td>hello@goblingear.example</td>
+                <td>+8801700000000</td>
+                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+            </tr>
+            <tr>
+                <td>SUP-02</td>
+                <td>Moonbox Movers</td>
+                <td>Professor Wobble</td>
+                <td>help@moonbox.example</td>
+                <td>+8801800000000</td>
+                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>

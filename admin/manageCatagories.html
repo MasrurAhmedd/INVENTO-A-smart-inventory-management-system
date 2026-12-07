@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Master Catalog Setup - System Admin</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1>Master Catalog Setup</h1>
+    <nav>
+        <a href="admin.html">Back to Dashboard</a>
+    </nav>
+    <hr>
+
+    <h2 id="add-category">Add Product Category</h2>
+    <form id="category-form" action="#" method="post">
+        <label for="cat_name">Category Name:</label><br>
+        <input type="text" id="cat_name" name="cat_name" placeholder="e.g. Zappy Gizmos, Moon Boxes" required><br><br>
+
+        <label for="cat_desc">Description:</label><br>
+        <textarea id="cat_desc" name="cat_desc" rows="3" cols="30"></textarea><br><br>
+
+        <button type="submit">Add Category</button>
+    </form>
+    <hr>
+
+    <h2>Add Unit of Measurement (UOM)</h2>
+    <form id="unit-form" action="#" method="post">
+        <label for="unit_name">Unit Name:</label><br>
+        <input type="text" id="unit_name" name="unit_name" placeholder="e.g. Kilogram, Box, Piece" required><br><br>
+
+        <label for="unit_code">Unit Abbreviation:</label><br>
+        <input type="text" id="unit_code" name="unit_code" placeholder="e.g. kg, bx, pcs" required><br><br>
+
+        <button type="submit">Add Unit</button>
+    </form>
+    <hr>
+
+    <h2>Existing Categories</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Category Name</th>
+                <th>Description</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="category-list">
+            <tr>
+                <td>CAT-101</td>
+                <td>Zappy Gizmos</td>
+                <td>Things that blink, beep, and sometimes wobble</td>
+                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+            </tr>
+            <tr>
+                <td>CAT-102</td>
+                <td>Moon Boxes</td>
+                <td>Boxes for sending gizmos on adventures</td>
+                <td><a href="#">Edit</a> | <a href="#">Delete</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Existing Units</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Unit Name</th>
+                <th>Abbreviation</th>
+            </tr>
+        </thead>
+        <tbody id="unit-list"></tbody>
+    </table>
+
+    <script src="../script.js"></script>
+</body>
+</html>
